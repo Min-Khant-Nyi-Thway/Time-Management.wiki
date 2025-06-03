@@ -101,4 +101,3 @@ Brian Tracy is saying:
 
 ---
 
-Would you like help writing a **daily routine that limits interruptions** based on your current schedule?

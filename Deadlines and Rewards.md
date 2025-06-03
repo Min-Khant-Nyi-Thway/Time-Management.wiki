@@ -126,4 +126,3 @@ Brian Tracy is saying:
 
 ---
 
-Would you like help setting up a **task + deadline + reward plan** for one of your current goals? I can walk you through it step by step.

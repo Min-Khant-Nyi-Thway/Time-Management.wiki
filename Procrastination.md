@@ -110,4 +110,3 @@ You should **use procrastination as a tool**, not a habit.
 
 ---
 
-Would you like help identifying tasks in your life that you should procrastinate (on purpose) versus ones you need to stop delaying? I can help sort them out for you.
