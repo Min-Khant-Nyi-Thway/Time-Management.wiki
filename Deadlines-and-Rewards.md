@@ -125,4 +125,8 @@ Brian Tracy is saying:
 > “You will get more done when you **set a time limit** and give yourself a **reward** for finishing. This creates a natural push to take action and builds motivation.”
 
 ---
+Previous Page >>[5.Concentration](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Concentration)
 
+Next Page >>[7.Time-Log](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Time-Log)
+
+Main Page >>[Main Page](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Brian-Tracy---Time-Management-(-21-principle-))
