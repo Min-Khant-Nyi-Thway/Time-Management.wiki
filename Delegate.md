@@ -146,4 +146,8 @@ Brian Tracy is saying:
 > “Don’t waste your time on tasks that others can do for you. Focus on what only **you** can do — and delegate the rest. It’s one of the smartest ways to multiply your productivity.”
 
 ---
+Previous Page >>[8.Procrastination](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Procrastination)
 
+Next Page >> [10.Meeting](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Meetings)
+
+Main Page >>[Main Page](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Brian-Tracy---Time-Management-(-21-principle-))
