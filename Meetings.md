@@ -113,4 +113,8 @@ Brian Tracy is saying:
 When you manage meetings well, they **enhance your productivity**. If not, they become **time traps** that kill momentum.
 
 ---
+Previous Page >>[9.Delegate](url)
 
+Next Page >>[11.Interruptions](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/interruptions)
+
+Main Page >>[Main Page](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Brian-Tracy---Time-Management-(-21-principle-))
