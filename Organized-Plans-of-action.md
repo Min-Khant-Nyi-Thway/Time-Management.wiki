@@ -83,3 +83,8 @@ Brian Tracy is saying:
 
 ---
 
+
+***
+[1.Goals](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Goals
+)                                                                                                                              [3.Analysis](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Analysis
+)
