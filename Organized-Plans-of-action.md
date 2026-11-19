@@ -83,8 +83,9 @@ Brian Tracy is saying:
 
 ---
 
-<<Previous  [1.Goals](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Goals)
+Previous Page>> [1.Goals](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Goals)
 
 
-Next Page>> [3.Analysis](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Analysis
-)
+Next Page>> [3.Analysis](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Analysis)
+
+Main Page >>[Main Page](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Brian-Tracy---Time-Management-(-21-principle-))
