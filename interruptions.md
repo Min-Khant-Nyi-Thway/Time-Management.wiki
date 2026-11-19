@@ -100,4 +100,8 @@ Brian Tracy is saying:
 > “Interruptions like phone calls and surprise visitors might seem small, but they steal your focus and time. If you want to manage your day well, you must **reduce or control these interruptions** to protect your deep work.”
 
 ---
+Previous Page >>[10. Meetings](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Meetings)
 
+Next Page >>[12. Key-Result-Areas](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Key-Result-Areas)
+
+Main Page >>[Main Page](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Brian-Tracy---Time-Management-(-21-principle-))
