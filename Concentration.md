@@ -134,3 +134,5 @@ Brian Tracy is saying:
 Previous Page >>[4.Set_Priorities](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Set-Priorities) 
 
 Next Page >>[6.Deadlins-and-Rewards](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Deadlines-and-Rewards)
+
+Main Page >>[Main Page](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Brian-Tracy---Time-Management-(-21-principle-))
