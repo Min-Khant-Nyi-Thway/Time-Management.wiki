@@ -82,4 +82,6 @@ Start by writing down your **top 3 goals** for the next 6–12 months. Then ask 
 
 That’s how Brian Tracy recommends mastering your time.
 
-<<[Previous_Page](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Brian-Tracy---Time-Management-(-21-principle-))  [2.Organized-Plans-of-action](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Organized-Plans-of-action)
+<<[Previous_Page](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Brian-Tracy---Time-Management-(-21-principle-))  
+
+[2.Organized-Plans-of-action](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Organized-Plans-of-action)>>
