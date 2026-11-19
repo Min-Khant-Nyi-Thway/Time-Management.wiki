@@ -131,4 +131,6 @@ Brian Tracy is saying:
 > “If you want to be successful with your time, you must **train yourself to concentrate** fully on your most important task, without switching or getting distracted. This one habit will multiply your productivity.”
 
 ---
+Previous Page >>[4.Set_Priorities](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Set-Priorities) 
 
+Next Page >>[6.Deadlins-and-Rewards](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Deadlines-and-Rewards)
