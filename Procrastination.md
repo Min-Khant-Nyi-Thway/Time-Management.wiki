@@ -109,7 +109,7 @@ Brian Tracy is saying:
 You should **use procrastination as a tool**, not a habit.
 
 ---
-Previous Page >>[6.Time-Log](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Time-Log)
+Previous Page >>[7.Time-Log](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Time-Log)
 
 Next Page >>[9.Delegate](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Delegate)
 
