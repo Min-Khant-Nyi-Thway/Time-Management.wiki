@@ -127,4 +127,8 @@ Brian Tracy is saying:
 > “Track your time honestly to find out where it's actually going. You’ll be surprised how much of it is lost to small distractions. Once you know the truth, you can improve it.”
 
 ---
+Previous Page >>[Deadlines-and-Rewards](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Deadlines-and-Rewards)
 
+Next Page >>[8.Procrastination](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Procrastination)
+
+Main Page >>[Main Page](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Brian-Tracy---Time-Management-(-21-principle-))
