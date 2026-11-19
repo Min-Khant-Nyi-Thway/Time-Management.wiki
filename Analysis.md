@@ -103,3 +103,13 @@ Brian Tracy is saying:
 
 ---
 
+<<Previous  [2.Organized-Plan-of-action](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Organized-Plans-of-action
+)
+
+
+Next Page>> [4.Set-Priorities](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Set-Priorities
+
+)
+
+
+[Main Page](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Brian-Tracy---Time-Management-(-21-principle-))
