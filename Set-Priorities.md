@@ -139,4 +139,8 @@ Brian Tracy is saying:
 > “Not everything on your to-do list is equally important. You must **sort your tasks** by what gives the **biggest return for your time**. Focus on what moves you toward your goals and ignore what doesn't.”
 
 ---
+Previous Page >>[3.Analysis](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Analysis)
 
+Next Page >>[5.Concentration](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Concentration)
+
+Main Page >>[Main Page](https://github.com/Min-Khant-Nyi-Thway/Time-Management/wiki/Brian-Tracy---Time-Management-(-21-principle-))
